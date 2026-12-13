@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.MaxJarvis" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">#f1ede6</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#ebe6dd</item>
+    </style>
+</resources>
